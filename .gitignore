@@ -1,0 +1,9 @@
+node_modules/
+venv/
+
+*.log
+*.tmp
+
+.DS_Store
+
+.env
